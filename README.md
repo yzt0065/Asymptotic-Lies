@@ -1,4 +1,4 @@
-# Asymptotic Lies
+# Asymptotic Lies (Auburn 2026 Fall Project 8)
 
 A maze game written in MIPS assembly for MARS 4.5. BFS, DFS, Dijkstra, A*, Greedy, 0-1 BFS and a
 right/down DP sweep solve 32×32 mazes live on the Bitmap Display, all sharing one search loop. In
